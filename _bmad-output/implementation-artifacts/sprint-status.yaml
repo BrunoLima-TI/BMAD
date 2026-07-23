@@ -1,0 +1,33 @@
+---
+project: bmad
+created: "2026-07-21"
+sprint: 1
+sprint_name: "OGE-Insight MVP - Sprint 1"
+
+# STATUS DEFINITIONS
+# story statuses: backlog, ready-for-dev, in-progress, review, done
+# epic statuses: backlog, in-progress, done
+
+development_status:
+  # Epic 1: Pipeline de Processamento
+  epic-1: done
+
+  1-1-modulo-regras-lexicas: done
+  1-2-utilitarios-processamento: done
+  1-3-ingestao-validacao-csv: done
+  1-4-pipeline-enriquecimento: done
+  1-5-anonimizacao-auditoria: done
+
+  # Epic 2: Dashboards Interativos
+  epic-2: done
+
+  2-1-configuracao-projeto: done
+  2-2-upload-csv-boas-vindas: done
+  2-3-dashboard-analista-fila: done
+  2-4-dashboard-gestor-heatmap: done
+  2-5-visao-estrategica-kpis: done
+  2-6-painel-orgao-demandas: done
+  2-7-identidade-visual-componentes: done
+  2-8-estados-acessibilidade-responsividade: done
+
+last_updated: "2026-07-23"
